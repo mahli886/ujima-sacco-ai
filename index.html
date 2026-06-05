@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ujima SACCO AI Loan System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🦁 Ujima SACCO Loan Portal</h1>
+
+    <form id="loanForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+
+      <select id="occupation">
+        <option value="market_vendor">Market Vendor</option>
+        <option value="formal_employee">Formal Employee</option>
+        <option value="farmer">Farmer</option>
+      </select>
+
+      <input type="number" id="income" placeholder="Monthly Income (KES)" required>
+
+      <input type="number" id="loan" placeholder="Loan Amount Requested" required>
+
+      <button type="submit">Submit Application</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
